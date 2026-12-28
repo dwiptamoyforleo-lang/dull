@@ -15,3 +15,10 @@
 .site-footer{min-height:100px;padding:25px 6.5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.site-footer .brand{font-size:25px}.site-footer p,.site-footer>a:not(.brand),.site-footer small{color:var(--muted);font:9px var(--mono);letter-spacing:1px}
 @media(max-width:760px){.site-header{height:70px}.menu-toggle{display:block;cursor:pointer}.navigation{display:none;position:absolute;top:70px;left:0;right:0;padding:22px 6.5%;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:22px}.navigation.open{display:flex}.nav-cta{text-align:center}.hero{grid-template-columns:1fr;padding-top:65px}.hero-art{min-height:300px;grid-row:2}.hero h1{font-size:clamp(105px,30vw,170px);margin-top:38px}.hero-bottom{grid-row:3}.intro-grid{grid-template-columns:1fr;gap:30px;padding-top:45px}.world-heading,.gallery-heading{display:block}.world-heading p,.gallery-heading p{margin-top:22px}.feature-grid{grid-template-columns:1fr}.feature-card{min-height:220px}.gallery-grid{grid-template-columns:1fr}.gallery-panel-large .gallery-scene{min-height:250px}.updates-stamp{position:static;margin-top:45px;font-size:40px}.section-wrap{padding:75px 7%}.site-footer{justify-content:center;text-align:center;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+.download-section{background:#e9e6e1}
+.download-card{display:flex;align-items:center;justify-content:space-between;gap:35px;padding:42px;border:1px solid #d3cec7;background:#f4f2ef;margin-top:38px}
+.download-card h2{font:700 clamp(42px,6vw,70px)/.95 "Space Grotesk",sans-serif;letter-spacing:-4px;margin:12px 0}
+.download-card h2 em{font-style:normal;color:#b51f25}
+.download-card p:not(.eyebrow){max-width:520px;color:#77716b;font-size:13px;line-height:1.9}
+.download-card .download-meta{font:9px "DM Mono",monospace;letter-spacing:1.2px}
+@media(max-width:650px){.download-card{align-items:flex-start;flex-direction:column;padding:25px}.download-card .button{width:100%;justify-content:space-between}}
