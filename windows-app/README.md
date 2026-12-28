@@ -1,6 +1,6 @@
 # DULL Windows app
 
-DULL is a small Windows desktop app that can apply a deliberately low-quality red, black and white wallpaper, then close itself.
+DULL is a Windows desktop application for applying a red, black and white wallpaper, with an option to restore the previous wallpaper.
 
 ## Safety and behavior
 
