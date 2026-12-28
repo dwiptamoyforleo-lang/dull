@@ -3,19 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#000000">
-  <title>DULL.</title>
+  <meta name="theme-color" content="#f4f2ef">
+  <meta name="description" content="DULL is an atmospheric mystery game. Something feels wrong.">
+  <title>DULL. — Official Game Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="gate">
+  <div id="password-gate" class="password-gate">
     <form id="password-form" autocomplete="off">
-      <label for="password">ENTER PASSWORD</label>
-      <input id="password" name="password" type="password" autocomplete="off" spellcheck="false" required>
+      <label for="password-input">ENTER PASSWORD</label>
+      <input id="password-input" type="password" autocomplete="off" spellcheck="false" required>
       <button type="submit">CONFIRM</button>
-      <p id="message" role="status" aria-live="polite"></p>
+      <p id="password-message" role="status" aria-live="polite"></p>
     </form>
+  </div>
+
+  <div class="announcement"><span class="status-dot"></span> THE WORLD IS QUIETER THAN IT SHOULD BE <span class="announcement-tag">DULL / 001</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="DULL home">DULL<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#about">THE GAME</a><a href="#world">THE WORLD</a><a href="#gallery">GALLERY</a>
+      <a class="nav-cta" href="#updates">STAY IN THE LOOP <span>↗</span></a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>AN ATMOSPHERIC MYSTERY GAME</span> <span>— EST. 2026</span></p>
+        <h1>DULL<span>.</span></h1>
+        <p class="hero-line">A LITTLE TOO<br><em>QUIET.</em></p>
+        <p class="hero-description">A familiar place. An unfamiliar feeling. Explore a world where the smallest details might mean everything.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#about">DISCOVER THE GAME <span>↗</span></a><a class="text-link" href="#gallery">VIEW THE GALLERY <span>↓</span></a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract red, charcoal and cream atmospheric artwork">
+        <div class="art-grain"></div><div class="art-label art-label-top">FIG. 01 / THE STILLNESS</div><div class="art-circle"></div><div class="art-block"></div><div class="art-cross">+</div><div class="art-label art-label-bottom">NOTHING LOOKS WRONG.</div><div class="art-index">D—001</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+    <section class="intro section-wrap" id="about">
+      <div class="section-meta"><span>01 — THE GAME</span><span>TAKE A CLOSER LOOK</span></div>
+      <div class="intro-grid"><h2>EVERYTHING<br>FEELS <span>OFF.</span></h2><div class="intro-copy">
+        <p class="lead">You know this place. Or at least, you think you do.</p>
+        <p>DULL is an atmospheric mystery game built around exploration, discovery and the uneasy feeling that something is just beyond your understanding.</p>
+        <p>Look closer. Follow the details. Decide what deserves your attention.</p>
+        <a class="underlined-link" href="#world">GET TO KNOW THE WORLD <span>↗</span></a>
+      </div></div>
+    </section>
+    <section class="world-section" id="world"><div class="section-wrap">
+      <div class="section-meta"><span>02 — THE WORLD</span><span>BEYOND THE ORDINARY</span></div>
+      <div class="world-heading"><h2>NOTHING<br>IS <em>OBVIOUS.</em></h2><p>There are stories in the spaces between things. DULL invites you to slow down and notice them.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-number">01 / OBSERVE</span><div class="feature-symbol symbol-eye">◉</div><h3>LOOK CLOSER.</h3><p>Small details can change the way you understand an entire place.</p></article>
+        <article class="feature-card feature-card-red"><span class="feature-number">02 / EXPLORE</span><div class="feature-symbol">⌁</div><h3>FIND YOUR WAY.</h3><p>Move through unusual spaces and uncover what they have to say.</p></article>
+        <article class="feature-card"><span class="feature-number">03 / QUESTION</span><div class="feature-symbol">?</div><h3>TRUST NOTHING.</h3><p>Keep an open mind. The first explanation is not always the right one.</p></article>
+      </div>
+    </div></section>
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-meta"><span>03 — VISUAL NOTES</span><span>FRAGMENTS FROM DULL</span></div>
+      <div class="gallery-heading"><h2>A WORLD IN<br><em>FRAGMENTS.</em></h2><p>Visual records from a place that refuses to explain itself.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-panel gallery-panel-large"><span>FRAME 001</span><div class="gallery-scene scene-one"></div><b>THE RED ROOM</b></div>
+        <div class="gallery-panel"><span>FRAME 002</span><div class="gallery-scene scene-two"></div><b>AFTER THE LIGHT</b></div>
+        <div class="gallery-panel"><span>FRAME 003</span><div class="gallery-scene scene-three"></div><b>NO WAY BACK</b></div>
+      </div>
+      <p class="gallery-note">CONCEPTUAL ART DIRECTION · FINAL GAME VISUALS TO BE REVEALED</p>
+    </section>
+    <section class="download-section section-wrap" id="download">
+      <div class="section-meta"><span>04 — DOWNLOAD</span><span>WINDOWS EDITION</span></div>
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">DULL / DESKTOP APPLICATION</p>
+          <h2>GET <em>DULL.</em></h2>
+          <p>The Windows x64 application is ready. Download the ZIP package and extract it to find <strong>DULL.exe</strong>.</p>
+          <p class="download-meta">WINDOWS 10/11 · 64-BIT · BUILD 5</p>
+        </div>
+        <a class="button button-dark" href="https://github.com/dwiptamoyforleo-lang/dull/actions/runs/52320821726#artifacts" target="_blank" rel="noopener">DOWNLOAD FOR WINDOWS <span>↓</span></a>
+      </div>
+    </section>
+    <section class="updates-section" id="updates"><div class="updates-inner">
+      <p class="eyebrow">04 — KEEP WATCHING</p><h2>THIS IS ONLY<br><em>THE BEGINNING.</em></h2>
+      <p>More information about DULL will appear here. For now, keep your eyes open.</p>
+      <a class="button button-light" href="mailto:hello@example.com">GET UPDATES <span>↗</span></a>
+      <div class="updates-stamp">DULL<br><small>END OF FILE_</small></div>
+    </div></section>
   </main>
+  <footer class="site-footer"><a class="brand" href="#top">DULL<span>.</span></a><p>AN EXPERIENCE THAT STAYS WITH YOU.</p><a href="#top">BACK TO TOP ↑</a><small>© 2026 DULL. ALL RIGHTS RESERVED.</small></footer>
   <script src="script.js"></script>
 </body>
 </html>
