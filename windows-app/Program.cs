@@ -50,7 +50,7 @@ internal sealed class MainForm : Form
             ForeColor = Color.FromArgb(190, 35, 43), Dock = DockStyle.Top, Height = 65
         };
         var description = new Label {
-            Text = "A deliberately dull little desktop prank.\nChoose when to apply the wallpaper.",
+            Text = "A simple desktop utility.\nChoose when to apply the wallpaper.",
             AutoSize = false, TextAlign = ContentAlignment.MiddleCenter,
             Dock = DockStyle.Top, Height = 58
         };
