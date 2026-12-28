@@ -84,12 +84,6 @@ internal sealed class MainForm : Form
 
     private void ApplyWallpaperAndExit()
     {
-        var answer = MessageBox.Show(
-            "This will change the Windows desktop wallpaper to the DULL design, then close DULL. Continue?",
-            "Confirm wallpaper change", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-
-        if (answer != DialogResult.Yes) return;
-
         try
         {
             Directory.CreateDirectory(appFolder);
@@ -105,7 +99,7 @@ internal sealed class MainForm : Form
         }
         catch (Exception ex)
         {
-            MessageBox.Show("The wallpaper could not be changed.\n\n" + ex.Message,
+            MessageBox.Show("The wallpaper could not be changed.\\n\\n" + ex.Message,
                 "DULL", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
