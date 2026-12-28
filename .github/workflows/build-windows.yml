@@ -1,0 +1,30 @@
+name: Build DULL for Windows
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "windows-app/**"
+      - ".github/workflows/build-windows.yml"
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Publish single-file Windows app
+        run: dotnet publish windows-app/DULL.WindowsApp.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish
+
+      - name: Upload Windows executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: DULL-Windows-x64
+          path: publish/DULL.exe
+          if-no-files-found: error
